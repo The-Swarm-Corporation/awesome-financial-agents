@@ -5,6 +5,7 @@ Here's a highly structured table of the frameworks, agents, tutorials, and more 
 
 | Name | Type | Description | Key Features | GitHub Link |
 |------|------|-------------|--------------|-------------|
+| Adanos | Data API | Market sentiment API for stock research agents | - Reddit, X / FinTwit, financial news, and Polymarket signals<br>- Developer-friendly API for market context<br>- Useful as optional agent research input | [Adanos](https://adanos.org/) |
 | Tickr Agent | Framework | Enterprise-ready Python library for building swarms of financial agents for stock analysis | - Powered by yfinance<br>- Uses loguru for logging<br>- Pydantic for data validation<br>- Multithreading support<br>- AI integration (via OpenAI)<br>- Technical analysis (RSI, moving averages)<br>- Real-time data processing | [Tickr Agent](https://github.com/The-Swarm-Corporation/TickrAgent) |
 | open-aladdin | Framework | Open-source risk analysis and portfolio management system | - Inspired by BlackRock's Aladdin platform<br>- Comprehensive risk assessment<br>- Management tools for stocks and securities | [open-aladdin](https://github.com/The-Swarm-Corporation/Open-Aladdin) |
 | CryptoAgent | Agent | Real-time cryptocurrency data analysis agent | - Integrates with CoinGecko API<br>- Uses OpenAI for report generation<br>- Real-time data fetching<br>- Advanced analysis<br>- Enterprise-grade reliability<br>- Customizable reports | [CryptoAgent](https://github.com/The-Swarm-Corporation/CryptoAgent) |
